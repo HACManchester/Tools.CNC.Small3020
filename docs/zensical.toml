@@ -1,12 +1,12 @@
 [project]
-site_url = "https://hacmanchesters.github.io/tools.cnc.small3020/"
+site_url = "https://hacmanchester.github.io/Tools.CNC.Small3020/"
 site_name = "Manchester Hackspace 3020 CNC"
 site_description = "docs for the small 3020 cnc"
 site_author = "Mancheser Hackspace"
 
 copyright = "Copyright &copy; 2026 Mancheser Hackspace"
 
-repo_url = "https://github.com/hacmanchester/tools.cnc.small3020"
+repo_url = "https://github.com/HACManchester/Tools.CNC.Small3020"
 repo_name = "hacmanchester/tools.cnc.small3020"
 edit_uri = "edit/main/docs/"
 
