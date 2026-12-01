@@ -33,6 +33,15 @@ I think to try out backlash or orthogonal compensation better we need to mill ou
   * Radiator is 6.13 inner, 9.7 outer
 
 There's a better radiator with 12mm inner dia screw thread
+try drilling a hole in a block of wood at 9 and 10mm wide to see what fits on the radiator
+
+
+#### Standards
+
+  * any screw threads on the pump or radiator will be G1/4 which is the standard, around 12.9mm dia
+    https://www.ekwb.com/blog/fittings-and-tubing-guide/
+  * adapters - https://www.amazon.co.uk/sourcing-map-Straight-Connector-Pneumatic/dp/B082S2DLMZ/?th=1
+
 
 ### Support Brackets
 
